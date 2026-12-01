@@ -9,6 +9,9 @@
 
 Entitlements manages the groups that govern access in OSDU: who belongs to which group, and which groups a caller holds when another service checks authorization.
 
+> [!NOTE]
+> Version 2.0.0 aligns version numbers across the OSDU SPI service repositories. The major bump does not by itself mark a breaking change.
+
 ## At a glance
 
 | | |
